@@ -1,8 +1,7 @@
 # Movie Seat Picker (MERN)
 
-- `phase1/Movie_Seat_Picker.cpp` – corrected Phase 1 (C++), now with the `now` clock and the no-orphan rule
-- `server/` – Phase 2 backend: Node, Express, MongoDB (Mongoose)
-- `client/` – Phase 2 frontend: React (Vite)
+- `server/` – Node, Express, MongoDB (Mongoose)
+- `client/` – React (Vite)
 
 ## Run it
 
