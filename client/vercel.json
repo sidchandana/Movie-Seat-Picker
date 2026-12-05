@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://movie-seat-picker-api.onrender.com/api/$1"
+      "destination": "https://movie-seat-picker.onrender.com/api/$1"
     }
   ]
 }
